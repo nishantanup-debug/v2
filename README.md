@@ -162,3 +162,6 @@ or port ranges.
 | `/clear` | Clear chat memory |
 
 Type `/help` or `help` to show the command list in chat.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66de32b0-5104-4857-85b7-cbe412491e7a" />
+
